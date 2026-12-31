@@ -139,17 +139,17 @@
 
 - [x] 08.01 Natación (deporte)
 - [x] 08.02 Natación: técnica de los cuatro estilos
-- [ ] 08.03 Natación: salidas, virajes y entrenamiento
+- [x] 08.03 Natación: salidas, virajes y entrenamiento
 - [x] 08.04 Aguas abiertas (deporte)
-- [ ] 08.05 Natación artística (deporte)
-- [ ] 08.06 Saltos de trampolín y plataforma (deporte)
-- [ ] 08.07 Vela (deporte)
-- [ ] 08.08 Vela: viento, rumbos y táctica de regata
-- [ ] 08.09 Remo (deporte)
-- [ ] 08.10 Piragüismo: esprint y eslalon (deporte)
-- [ ] 08.11 Surf (deporte)
-- [ ] 08.12 Windsurf y kitesurf (deporte)
-- [ ] 08.13 Moverse en el agua: flotación, resistencia y propulsión
+- [x] 08.05 Natación artística (deporte)
+- [x] 08.06 Saltos de trampolín y plataforma (deporte)
+- [x] 08.07 Vela (deporte)
+- [x] 08.08 Vela: viento, rumbos y táctica de regata
+- [x] 08.09 Remo (deporte)
+- [x] 08.10 Piragüismo: esprint y eslalon (deporte)
+- [x] 08.11 Surf (deporte)
+- [x] 08.12 Windsurf y kitesurf (deporte)
+- [x] 08.13 Moverse en el agua: flotación, resistencia y propulsión
 
 ### 09. Deportes de invierno
 
