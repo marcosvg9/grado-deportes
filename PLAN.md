@@ -137,10 +137,10 @@
 
 ### 08. Deportes acuáticos y náuticos
 
-- [ ] 08.01 Natación (deporte)
-- [ ] 08.02 Natación: técnica de los cuatro estilos
+- [x] 08.01 Natación (deporte)
+- [x] 08.02 Natación: técnica de los cuatro estilos
 - [ ] 08.03 Natación: salidas, virajes y entrenamiento
-- [ ] 08.04 Aguas abiertas (deporte)
+- [x] 08.04 Aguas abiertas (deporte)
 - [ ] 08.05 Natación artística (deporte)
 - [ ] 08.06 Saltos de trampolín y plataforma (deporte)
 - [ ] 08.07 Vela (deporte)

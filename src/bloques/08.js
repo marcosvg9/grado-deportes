@@ -1,0 +1,190 @@
+// Bloque 08 · Deportes acuáticos y náuticos
+// Formato de cada campo: PLANTILLA.md. El número f de cada cifra es la posición de su fuente en la lista del final, contando desde 1.
+ampliar('08.01',{
+tipo:'deporte',minutos:45,
+pregunta:'¿Por qué los mejores nadadores pasan parte de la carrera bajo el agua?',
+clave:'La natación en piscina mide quién recorre antes una distancia con un estilo dado. Se decide en cuatro partes: **salida, nado, virajes y llegada**. Bajo la superficie se frena menos, y por eso el reglamento pone un límite de **15 metros** a esa ventaja.',
+objetivos:['Contar cómo pasó de actividad recreativa a deporte olímpico.','Distinguir piscina corta y larga, estilos y relevos.','Explicar la regla de los 15 metros y la de los bañadores.','Convertir tiempos en ritmos y velocidades.'],
+requiere:[],abre:['08.02','08.03','08.04'],
+origen:[
+'La gente nada desde la prehistoria, pero la competición moderna creció en **Inglaterra** en el siglo XIX. Hacia 1837 una sociedad organizaba pruebas en seis piscinas de Londres.[^1] Entonces dominaba la braza.',
+'Los estilos rápidos llegaron de fuera de Europa. En 1844, dos nativos americanos mostraron en Londres un nado con los brazos por el aire. John Trudgen popularizó otra versión en 1873, y la familia australiana **Cavill** contribuyó después a dar forma al crol.[^1]',
+'Los hombres nadaron ya en los primeros Juegos modernos, en 1896. Las mujeres tuvieron que esperar hasta **1912**. La federación internacional, la FINA, nació en 1908 y se llama **World Aquatics** desde finales de 2022.[^1]'],
+hitos:[[1896,'Natación masculina en los primeros Juegos modernos.'],[1908,'Se funda la federación internacional.'],[1912,'Primeras pruebas olímpicas femeninas.'],[1952,'La mariposa se separa de la braza.'],[1973,'Primeros campeonatos del mundo.'],[2010,'Se prohíben los bañadores de cuerpo entero.'],[2028,'Los Ángeles añadirá los 50 metros de espalda, braza y mariposa.']],
+reglas:[
+{t:'La piscina',p:['En los Juegos y los Mundiales se compite en **piscina larga**, de 50 metros. Mide 25 de ancho, tiene calles de al menos 2,5 metros y una profundidad mínima de 2.[^1] La **corta** es de 25 metros. Sus tiempos son mejores, porque hay el doble de virajes, y sus récords se guardan aparte.']},
+{t:'Estilos y pruebas',p:[{tabla:{cab:['Estilo','Pruebas olímpicas en 2028'],filas:[['Libre','50, 100, 200, 400, 800 y 1.500 m'],['Espalda, braza y mariposa','50, 100 y 200 m'],['Estilos individual','200 y 400 m'],['Relevos','4 × 100 y 4 × 200 libre, 4 × 100 estilos']]}},'En la prueba **individual de estilos** se nada en este orden: mariposa, espalda, braza y libre. En el **relevo de estilos** cambia: espalda, braza, mariposa y libre.[^1] La razón es sencilla: la espalda sale desde el agua, y así no estorba a quien llega.']},
+{t:'Los quince metros',p:['En libre, espalda y mariposa se puede ir sumergido hasta **15 metros** después de la salida y de cada viraje. Para entonces, la cabeza debe haber salido a la superficie.[^2] En braza se permite una sola acción larga de brazos bajo el agua, con una patada de delfín, antes de empezar a nadar.[^3]','La regla llegó porque algunos nadadores hacían casi todo el recorrido buceando.']},
+{t:'Virajes, llegada y salida',p:['En libre y espalda basta con tocar la pared con cualquier parte del cuerpo; por eso se ve la **voltereta**. En braza y mariposa hay que tocar con **las dos manos a la vez**.[^8] Quien sale antes de la señal puede quedar descalificado.[^8]']},
+{t:'El bañador',p:['Desde 2010, el bañador debe ser de tejido. En hombres cubre como máximo de la cintura a la rodilla; en mujeres, de los hombros a la rodilla.[^4] Se acabó así con los trajes de poliuretano, que ayudaron a batir más de 130 récords mundiales entre 2008 y 2009.[^4]']}],
+tecnica:[
+{t:'Salida y nado subacuático',p:['La salida es el momento más rápido. Se entra por un hueco pequeño y se avanza con patadas de delfín, con los brazos estirados. Hay que subir cuando la velocidad iguala a la de nado, ni antes ni después.']},
+{t:'El nado',p:['Los cuatro estilos se explican en [[08.02]]. En todos hay que mantener el cuerpo largo y no acelerar los brazos a costa de resbalar.']},
+{t:'El viraje',p:['Un buen viraje devuelve velocidad gratis. Se llega sin frenar, se gira compacto, se empuja con fuerza y se sale en línea recta. En 1.500 metros en piscina larga hay 29. Ganar dos décimas en cada uno son casi seis segundos.']}],
+tactica:[
+{t:'Repartir el esfuerzo',p:['En 50 metros se va al máximo desde el principio. En 100 se sale muy rápido y se intenta perder poco. De 400 en adelante conviene un ritmo casi constante, con un último tramo fuerte.']},
+{t:'Leer a los rivales',p:['En la calle central se ve mejor a los demás, y la ocupan quienes hicieron los mejores tiempos previos. En libre se elige hacia qué lado respirar para vigilar a alguien. Con ocho calles, quien nada en una esquina a veces ataca sin que la vean.']},
+{t:'Series y finales',p:['En una semana de campeonato se nadan series por la mañana y finales por la tarde. Hay que clasificarse sin vaciarse. Es difícil acertar: relajarse media décima de más puede dejarte fuera.']}],
+competiciones:[
+{n:'Juegos Olímpicos',q:'La piscina pasará de 35 a 41 pruebas en 2028.[^5]',c:'Cada cuatro años'},
+{n:'Campeonatos del Mundo de World Aquatics',q:'Piscina larga, junto a saltos, waterpolo, artística y aguas abiertas. Los de 2025 fueron en Singapur.[^7]',c:'Cada dos años'},
+{n:'Mundial de piscina corta',q:'Pruebas en vaso de 25 metros.',c:'Cada dos años'},
+{n:'Campeonatos de Europa y Panpacíficos',q:'Los grandes campeonatos regionales. En 2026 dieron varios récords mundiales.[^6]',c:'Según el calendario de cada organización'}],
+cifras:[
+{n:'Piscina larga',v:'50 m',d:'Obligatoria en Juegos y Mundiales.',f:1},
+{n:'Límite sumergido',v:'15 m',d:'Tras la salida y cada viraje, en libre, espalda y mariposa.',f:2},
+{n:'Ancho mínimo de calle',v:'2,5 m',d:'En una piscina de Mundial.',f:1},
+{n:'Pruebas en Los Ángeles 2028',v:'41',d:'Solo en piscina. En París 2024 fueron 35.',f:5},
+{n:'Braza al máximo nivel',v:'1,7 m/s',d:'Es el estilo más lento.',f:3},
+{n:'Récords con bañadores no textiles',v:'Más de 130',d:'Hasta agosto de 2009.',f:4}],
+vigentes:[
+{n:'50 m libre, hombres',v:'20,88 s',d:'Cameron McEvoy, Australia. Shenzhen, marzo de 2026.',f:6,revisada:'2026-12-31'},
+{n:'50 m libre, mujeres',v:'23,19 s',d:'Kate Douglass, Estados Unidos. Irvine, agosto de 2026.',f:6,revisada:'2026-12-31'},
+{n:'100 m libre, hombres',v:'46,40 s',d:'Pan Zhanle, China. París, julio de 2024.',f:6,revisada:'2026-12-31'},
+{n:'100 m libre, mujeres',v:'51,68 s',d:'Marrit Steenbergen, Países Bajos. Roma, junio de 2026.',f:6,revisada:'2026-12-31'},
+{n:'1.500 m libre, hombres',v:'14 min 26,79 s',d:'Johannes Liebmann, Alemania. París, agosto de 2026.',f:6,revisada:'2026-12-31'},
+{n:'1.500 m libre, mujeres',v:'15 min 20,48 s',d:'Katie Ledecky, Estados Unidos. Indianápolis, mayo de 2018.',f:6,revisada:'2026-12-31'},
+{n:'400 m estilos, hombres',v:'4 min 02,50 s',d:'Léon Marchand, Francia. Fukuoka, julio de 2023.',f:6,revisada:'2026-12-31'},
+{n:'400 m estilos, mujeres',v:'4 min 23,65 s',d:'Summer McIntosh, Canadá. Victoria, junio de 2025.',f:6,revisada:'2026-12-31'}],
+practica:{t:'¿Dónde se escapan los segundos?',p:['Noa y Eva, inventadas, nadan 200 metros libres en piscina larga. Las dos tardan 32 segundos en cada 50 cuando solo se mide el nado. Noa pierde 0,6 segundos más que Eva en la salida y 0,5 más en cada viraje.'],preguntas:[
+['¿Cuánto pierde Noa en total?',['En 200 metros con piscina de 50 hay tres virajes. 0,6 + 3 × 0,5 = **2,1 segundos**.','Con el mismo nado, llega más de tres metros por detrás.']],
+['¿Y si la prueba fuera en piscina de 25 metros?',['Habría siete virajes: 0,6 + 7 × 0,5 = **4,1 segundos**. La piscina corta castiga más un mal viraje.','Noa debe entrenarlos en cada sesión, en lugar de descansar en la pared.']]]},
+ejercicios:[
+{p:'¿A qué velocidad media se nadan 100 metros en 46,40 segundos?',r:2.155,u:'m/s',tol:.01,pista:'Divide distancia entre tiempo.',sol:'100 / 46,40 = **2,16 m/s**, unos 7,8 km/h.'},
+{p:'14 min 26,79 s en 1.500 metros. ¿Cuántos segundos son de media cada 100?',r:57.8,u:'s',tol:.1,pista:'Pasa el tiempo a segundos y divide entre 15.',sol:'866,79 / 15 = **57,8 segundos**.'},
+{p:'Nadas 400 metros en 8 minutos. ¿Cuántos minutos tardas de media en cada 100?',r:2,u:'min',tol:.01,pista:'Son cuatro tramos.',sol:'8 / 4 = **2 minutos** por cada 100 metros.'}],
+abierta:{p:'¿Hizo bien la federación al prohibir los bañadores de poliuretano? Argumenta con dos razones a favor y una en contra.',
+rubrica:['Explico qué ventaja daban.','Doy dos razones para prohibirlos.','Reconozco un argumento contrario.','Termino con una postura propia.'],
+modelo:'Aquellos trajes repelían el agua, comprimían el cuerpo y ayudaban a llevarlo más alto. En poco más de un año cayeron más de 130 récords. Creo que prohibirlos fue razonable por dos motivos. El primero es que ya no se sabía si ganaba la persona o la tela, y no a todo el mundo le ayudaban igual. El segundo es la igualdad: eran caros, se estropeaban pronto y quien tenía contrato con otra marca salía perdiendo. En contra se puede decir que todo deporte cambia con su material, y que en atletismo se aceptan zapatillas que también ayudan. Además, la decisión dejó récords muy difíciles de batir durante años, porque no se anularon. Aun así, prefiero la norma actual. Un límite claro y conocido antes de competir es más justo que una carrera entre fabricantes.'},
+resumen:['La natación moderna nació en Inglaterra en el siglo XIX.','Las mujeres compiten en los Juegos desde 1912.','Bajo el agua se frena menos, y por eso hay un límite de 15 metros.','En braza y mariposa se toca la pared con las dos manos.','Los bañadores de cuerpo entero se prohibieron en 2010.','Los récords de piscina corta y larga se guardan por separado.'],
+vocabulario:[['Piscina larga','La de 50 metros, usada en Juegos y Mundiales.'],['Piscina corta','La de 25 metros.'],['Viraje','Cambio de sentido en la pared.'],['Nado subacuático','Avance sumergido tras la salida o el viraje.'],['Estilos','Prueba que combina los cuatro estilos.'],['Poyete','Plataforma desde la que se sale.']],
+test:[
+['¿Qué límite tiene el nado sumergido en crol?',['Diez brazadas','15 metros','La mitad de la piscina'],1,'Se aplica tras la salida y cada viraje.'],
+['¿Cuál es el orden del relevo de estilos?',['Espalda, braza, mariposa y libre','Mariposa, espalda, braza y libre','Braza, espalda, libre y mariposa'],0,'Empieza la espalda porque sale desde el agua.'],
+['¿Por qué se nada más rápido en piscina corta?',['Porque el agua está más caliente','Porque las calles son más anchas','Porque hay más virajes'],2,'Cada impulso en la pared da velocidad.'],
+['¿Cómo se toca la pared al virar en mariposa?',['Con un pie','Con las dos manos a la vez','Con la mano más cercana'],1,'La misma norma vale para la braza.'],
+['¿Desde cuándo hay natación olímpica femenina?',['Desde 1912','Desde 1896','Desde 1952'],0,'La masculina empezó en 1896.'],
+['¿Qué añade el programa de Los Ángeles 2028?',['Una travesía de 25 kilómetros','Los relevos de estilos','Los 50 metros de espalda, braza y mariposa'],2,'Son seis pruebas nuevas, tres por sexo.']],
+fuentes:[
+['Wikipedia. Natación de competición','https://en.wikipedia.org/wiki/Swimming_(sport)'],
+['Wikipedia. Estilo libre','https://en.wikipedia.org/wiki/Freestyle_swimming'],
+['Wikipedia. Braza','https://en.wikipedia.org/wiki/Breaststroke'],
+['Wikipedia. Historia del bañador de competición','https://en.wikipedia.org/wiki/History_of_competitive_swimwear'],
+['World Aquatics (2025). Nuevas pruebas para Los Ángeles 2028','https://www.worldaquatics.com/news/4246119/swimming-olympics-sports-programme-new-events-50m-backstroke-breaststroke-butterfly-los-angeles-2028-la28-ioc-executive-board'],
+['Wikipedia. Récords mundiales de natación','https://en.wikipedia.org/wiki/List_of_world_records_in_swimming'],
+['Wikipedia. Campeonatos del Mundo de World Aquatics','https://en.wikipedia.org/wiki/World_Aquatics_Championships'],
+['World Aquatics. Reglamento de natación','https://media.specialolympics.org/resources/sports-essentials/swimming/m-e-r-c/World-Aquatics-Swimming-Rules-EN.pdf']]})
+
+ampliar('08.02',{
+tipo:'tema',minutos:45,
+pregunta:'¿Por qué nadar mejor suele servir más que nadar más fuerte?',
+clave:'El agua frena muchísimo. Avanza más quien consigue **ofrecer poca resistencia** y **empujar agua hacia atrás**. Los cuatro estilos resuelven ese problema de formas distintas, con un reglamento que decide qué está permitido en cada uno.',
+objetivos:['Explicar los dos problemas de todo estilo: resistencia y propulsión.','Describir los rasgos de crol, espalda, braza y mariposa.','Relacionar velocidad, frecuencia y distancia por ciclo.','Elegir un ejercicio de técnica según el error.'],
+requiere:['08.01'],abre:['08.03','08.04','08.13'],
+desarrollo:[
+{t:'Primero, no frenar',p:['Cuando nadas, el agua te frena más cuanto más rápido vas. En una aproximación sencilla, la resistencia crece con el **cuadrado** de la velocidad: doblarla exige vencer cerca de cuatro veces más resistencia.','Por eso la postura va antes que la fuerza. Un cuerpo largo y horizontal atraviesa un hueco pequeño. Si las piernas se hunden, el hueco se hace grande y cada brazada rinde menos.',{lista:['Mira al fondo, no hacia delante.','Alarga el cuello y aprieta un poco el abdomen.','Impúlsate de la pared con brazos y piernas bien estirados.']},'La física completa está en [[08.13]].']},
+{t:'Crol',p:['Es el estilo más rápido en la superficie. En las pruebas de **estilo libre** casi todo el mundo lo usa, aunque el reglamento permite otros.[^1] Los brazos se alternan, el cuerpo gira sobre su eje y las piernas baten arriba y abajo.',
+{pasos:[['Entrada','La mano entra delante del hombro y se estira.'],['Agarre','La mano y el antebrazo se colocan para empujar hacia atrás.'],['Tracción','El brazo pasa bajo el cuerpo y acelera.'],['Recobro','El brazo sale relajado y vuelve por el aire.']]},
+'Los **brazos** hacen casi todo el trabajo de avance. Un estudio con 23 nadadores jóvenes sujetos por una cuerda atribuyó a los brazos el 70 % de la fuerza en chicos y el 67 % en chicas.[^2] Otros trabajos, hechos con otros métodos, hablan de entre el 87 y el 90 %.[^3] La cifra exacta depende de cómo se mida; el orden, no.','Para respirar se gira la cabeza **con** el cuerpo. Levantarla hunde las piernas.']},
+{t:'Espalda',p:['Se parece a un crol boca arriba. Respirar es fácil, pero no se ve adónde se va. Es el único estilo cuya salida se hace **desde el agua**.[^4] Los brazos se alternan, el cuerpo gira y la cadera debe ir alta. El error típico es sentarse en el agua, con la cadera hundida.','Las banderas colgadas sobre la piscina avisan de que se acerca la pared. Se cuentan las brazadas desde ellas hasta tocar.']},
+{t:'Braza',p:['Es el más lento de los cuatro. Los mejores rondan **1,7 metros por segundo**.[^5] Brazos y piernas se mueven a la vez y de forma simétrica. La patada se parece a la de una rana y aporta mucho más avance que en crol.','Su velocidad sube y baja en cada ciclo, porque al recoger las piernas el cuerpo se frena. De ahí la importancia de **deslizar**: después de la patada se mantiene la postura larga un instante. El orden que se enseña es «brazos, respira, patada, desliza».','La patada de tijera, con una pierna distinta de la otra, no está permitida.[^5]']},
+{t:'Mariposa',p:['Los dos brazos vuelven juntos por el aire y las piernas se mueven unidas, como la cola de un delfín. Hay **dos patadas por ciclo**: una al entrar las manos y otra al salir.','Nació de una rendija del reglamento de braza, que no prohibía devolver los brazos por encima del agua. Se separó como estilo propio en 1952 y llegó a los Juegos en 1956.[^6]','No sale a base de fuerza. El movimiento empieza en el pecho y pasa a la cadera. Los principiantes empujan hacia arriba para respirar, y basta con adelantar la barbilla.']},
+{t:'Frecuencia y longitud',p:['La velocidad es el producto de dos cosas.',{cita:'Velocidad = distancia por ciclo × ciclos por segundo',de:'Relación básica para cualquier estilo'},
+'Remar más deprisa acortando mucho cada brazada puede dejarte igual y más cansado. Contar los ciclos por largo es la forma más barata de vigilarlo. Los fondistas suelen buscar brazadas largas. Los velocistas aceptan acortarlas a cambio de más frecuencia.','En aguas abiertas, con olas y gente, una brazada algo más corta y frecuente puede ser más estable que una muy larga.']}],
+debate:{probado:['La resistencia del agua crece mucho con la velocidad.','En crol, los brazos aportan la mayor parte del avance.','La braza es el estilo de competición más lento.'],
+discutido:[['¿Cuánto ayudan las piernas en crol?',['En velocidad ayudan bastante y mantienen el cuerpo alto. En distancias largas cuestan mucho oxígeno para lo que empujan, y muchos fondistas y triatletas baten poco. La respuesta cambia con la prueba y con la persona.']],['¿Se avanza por empuje o por sustentación?',['Durante décadas se enseñó a dibujar una «S» con la mano para trabajar como una hélice. Hoy se insiste más en empujar hacia atrás con mano y antebrazo. En realidad actúan las dos fuerzas, y su reparto se sigue midiendo.']]]},
+practica:{t:'Contar brazadas',p:['Lía, inventada, nada 25 metros a crol. Descontando el impulso de la pared, recorre 20 metros nadando.',{tabla:{cab:['Largo','Ciclos','Tiempo nadando'],filas:[['Normal','10','20 s'],['Muy rápida de brazos','14','20 s'],['Larga y con buen agarre','9','18 s']]}}],preguntas:[
+['Calcula la distancia por ciclo en cada largo.',['20 / 10 = **2,0 m**. 20 / 14 = **1,43 m**. 20 / 9 = **2,22 m**.']],
+['¿Qué aprende del segundo largo?',['Movió los brazos un 40 % más y tardó lo mismo. Perdió agarre: las manos resbalaron en lugar de empujar agua.','Para mejorar, primero conviene fijar la brazada larga y después subir la frecuencia poco a poco, sin perder más que unos centímetros por ciclo.']]]},
+ejercicios:[
+{p:'Un nadador avanza 2,2 metros por ciclo y hace 0,75 ciclos por segundo. ¿A qué velocidad va?',r:1.65,u:'m/s',tol:.01,pista:'Multiplica.',sol:'2,2 × 0,75 = **1,65 m/s**.'},
+{p:'Si la resistencia crece con el cuadrado de la velocidad, ¿por cuánto se multiplica al pasar de 1,0 a 1,5 m/s?',r:2.25,u:'veces',tol:.01,pista:'Eleva 1,5 al cuadrado.',sol:'1,5² = **2,25 veces**.'},
+{p:'A 1,7 m/s, ¿cuántos segundos se tardan en recorrer 50 metros sin contar salida ni viraje?',r:29.4,u:'s',tol:.1,pista:'Divide distancia entre velocidad.',sol:'50 / 1,7 = **29,4 s**.'}],
+abierta:{p:'Una persona adulta nada crol muy cansada: levanta la cabeza para respirar y se le hunden las piernas. Ordena tres correcciones.',
+rubrica:['Empiezo por la postura y la respiración.','Explico la causa y no solo la orden.','Propongo un ejercicio concreto.','No le pido más fuerza.'],
+modelo:'Empezaría por la cabeza. Al levantarla, la cadera y las piernas bajan y el cuerpo se vuelve un freno. Le pediría que mire al fondo y que, para respirar, gire con todo el cuerpo hasta dejar una oreja en el agua. Lo practicaría batiendo piernas de lado, con un brazo estirado, seis patadas por cada lado. Lo segundo sería soltar el aire dentro del agua. Mucha gente lo aguanta, llega ahogada y por eso levanta la cabeza. Con unas burbujas continuas, la inspiración es más corta y tranquila. Lo tercero, el agarre: nadar despacio contando brazadas e intentar quitar una por largo. No le mandaría series duras todavía, porque repetiría el error cansándose más. Y le pondría tramos de 25 metros con descanso, para que cada uno salga bien.'},
+resumen:['Antes de empujar más, hay que frenar menos.','En crol mandan los brazos y la respiración va con el giro.','La espalda facilita respirar y exige orientarse.','En braza se desliza tras la patada.','La mariposa lleva dos patadas por ciclo.','Velocidad es distancia por ciclo multiplicada por frecuencia.'],
+vocabulario:[['Agarre','Momento en que mano y antebrazo se colocan para empujar agua.'],['Recobro','Vuelta del brazo a la posición inicial.'],['Batido','Movimiento alterno de las piernas en crol y espalda.'],['Ciclo','Una brazada completa de los dos brazos.'],['Ondulación','Movimiento de delfín con las piernas juntas.']],
+test:[
+['¿Qué ocurre si levantas la cabeza al respirar en crol?',['Entra menos agua en la nariz','Se hunden las piernas','Aumenta la distancia por ciclo'],1,'El cuerpo ofrece más resistencia.'],
+['¿Qué estilo empieza desde dentro del agua?',['La espalda','La mariposa','La braza'],0,'Los demás salen desde el poyete.'],
+['¿Cuántas patadas lleva un ciclo de mariposa?',['Una por cada brazo alterno','Seis','Dos'],2,'Una al entrar las manos y otra al salir.'],
+['¿Por qué se desliza en braza?',['Porque el reglamento obliga a parar','Porque aprovecha la velocidad de la patada','Porque así se respira dos veces'],1,'Después la velocidad cae al recoger las piernas.'],
+['¿Qué parte del cuerpo aporta más avance en crol?',['Los brazos','Las piernas','La cabeza'],0,'La cifra cambia según el método, pero no el orden.'],
+['Si subes la frecuencia y no vas más rápido…',['Has mejorado la técnica','El reloj está adelantado','Ha bajado la distancia por ciclo'],2,'La velocidad es el producto de las dos.']],
+fuentes:[
+['Wikipedia. Estilo libre','https://en.wikipedia.org/wiki/Freestyle_swimming'],
+['Morouço y otros (2015). Aportación de brazos y piernas en crol','https://pmc.ncbi.nlm.nih.gov/articles/PMC4619838/'],
+['Romagnoli y otros (2025). Propulsión de los brazos en crol','https://pmc.ncbi.nlm.nih.gov/articles/PMC11768475'],
+['Wikipedia. Espalda','https://en.wikipedia.org/wiki/Backstroke'],
+['Wikipedia. Braza','https://en.wikipedia.org/wiki/Breaststroke'],
+['Wikipedia. Mariposa','https://en.wikipedia.org/wiki/Butterfly_stroke']]})
+
+ampliar('08.04',{
+tipo:'deporte',minutos:45,
+pregunta:'¿Cómo se gana una carrera sin calles, sin líneas en el fondo y con rivales tocándote los pies?',
+clave:'En aguas abiertas se nada en el mar, en lagos o en ríos. Además de nadar bien hay que **orientarse, ir a rueda, comer en marcha y manejar la temperatura**. El más rápido en piscina no siempre gana.',
+objetivos:['Distinguir competición, travesía popular y reto en solitario.','Explicar qué gana quien nada detrás de otro.','Conocer los límites de temperatura y el uso del neopreno.','Preparar un baño en aguas abiertas con seguridad.'],
+requiere:['08.01'],abre:['07.13'],
+origen:[
+'Antes de las piscinas, nadar era nadar en aguas abiertas. Las pruebas de los Juegos de **1896** se disputaron en el mar, en una bahía cercana a Atenas.[^1]',
+'La gran hazaña del siglo XIX fue el **canal de la Mancha**. Matthew Webb lo cruzó en 1875, en 21 horas y 45 minutos y nadando a braza. En 1926, con 19 años, **Gertrude Ederle** fue la primera mujer en lograrlo. Lo hizo a crol y rebajó en casi dos horas el mejor tiempo de los hombres.[^2]',
+'Como competición regular llegó mucho más tarde. Está en los Mundiales desde 1991 y es disciplina olímpica propia desde Pekín 2008, con los 10 kilómetros.[^1]'],
+hitos:[[1875,'Webb cruza el canal de la Mancha.'],[1896,'La natación olímpica se disputa en el mar.'],[1926,'Ederle, primera mujer en cruzar el canal.'],[1991,'Las aguas abiertas entran en los Mundiales.'],[2008,'Debut olímpico de los 10 kilómetros.'],[2025,'Primer Mundial con la prueba eliminatoria de 3 kilómetros.']],
+reglas:[
+{t:'Distancias',p:['En los Juegos se nadan **10 kilómetros**. Los Mundiales añaden 5 kilómetros, un relevo mixto de cuatro tramos de 1.500 metros y una eliminatoria de 3 kilómetros.[^3] Esta última se nada por rondas de 1.500, 1.000 y 500 metros, con unos diez minutos entre ellas.[^4]']},
+{t:'Temperatura y neopreno',p:['En competición internacional el agua debe estar entre **16 y 31 grados**. Se mide dos horas antes, a 40 centímetros de profundidad.[^3]',{tabla:{cab:['Agua','Neopreno en estas pruebas'],filas:[['Menos de 16 °C','No se compite'],['De 16 a menos de 18 °C','Obligatorio'],['18 °C o más','Prohibido, salvo decisión arbitral'],['Más de 31 °C','No se compite']],pie:'Reglas de World Aquatics de 2025. Entre 18 y 20 °C el árbitro puede exigirlo si hay peligro.'}},'El **triatlón tiene sus propios límites**. Se ven en [[07.13]]. Las travesías populares también fijan los suyos, así que hay que leer el reglamento de cada una.']},
+{t:'Contacto y sanciones',p:['El contacto casual es inevitable. Estorbar, hundir o tirar de alguien, no. La primera falta se señala con **bandera amarilla** y la segunda, con **roja**, que es descalificación.[^3]']},
+{t:'Comida y llegada',p:['En las pruebas largas hay plataformas desde las que el equipo ofrece bebida con una **pértiga** de hasta 5 metros. Para terminar hay que tocar la placa de meta. Se lleva un transpondedor en cada muñeca.[^3]','Quien acaba muy lejos queda fuera de tiempo: hay 15 minutos por cada 5 kilómetros desde la llegada del primero, hasta un máximo de 120.[^3]']}],
+tecnica:[
+{t:'Mirar sin hundirse',p:['Cada pocas brazadas hay que **levantar los ojos** para buscar la boya. Se asoman solo las gafas, como un cocodrilo, y la respiración llega después, de lado. Si levantas toda la cabeza, bajan las piernas.','Busca también una referencia grande en tierra, alineada con la boya: un edificio o un monte. Se ve mejor desde el agua.']},
+{t:'Adaptar el crol',p:['Conviene respirar por los dos lados, para evitar las olas y el sol. Con oleaje ayuda un recobro más alto y una brazada algo más frecuente. En las boyas se acorta el giro y se nada pegado, sin pararse.']}],
+tactica:[
+{t:'Ir a rueda',p:['Nadar detrás de otra persona ahorra mucho. En un experimento, situarse entre 0 y 50 centímetros detrás de los pies redujo la resistencia alrededor de un **20 %**. Al lado, el beneficio fue del 6 al 7 %.[^5]','Tiene pegas. Si quien va delante se desvía, tú también. Por eso hay que mirar igualmente de vez en cuando.']},
+{t:'Colocarse y rematar',p:['Las boyas estrechan el grupo. Quien llega delante gira limpio y quien llega atrás frena y luego gasta para volver. Los 10 kilómetros suelen decidirse al final, con un cambio de ritmo.','El Europeo de 2026, en el Sena, es un ejemplo. Florian Wellbrock lideró buena parte de la carrera, perdió contacto cuando David Betlehem saltó a la cabeza y lo superó en los últimos 500 metros. Ganó por **2,2 segundos** tras casi dos horas.[^6]']},
+{t:'Comer antes de necesitarlo',p:['Una prueba de dos horas a ritmo alto se nota en las reservas. Se toma energía en las plataformas y a veces se lleva un gel en el bañador. Las cantidades se tratan en [[13.07]].']}],
+competiciones:[
+{n:'Juegos Olímpicos',q:'10 kilómetros, una prueba por sexo. En París 2024 se nadaron en el Sena.',c:'Cada cuatro años'},
+{n:'Campeonatos del Mundo',q:'5 y 10 kilómetros, eliminatoria de 3 y relevo mixto.',c:'Cada dos años'},
+{n:'Campeonatos de Europa',q:'En 2026 se disputaron en París, también en el Sena.[^6]',c:'Cada dos años'},
+{n:'Copa del Mundo',q:'Circuito internacional con varias sedes.',c:'Cada temporada'},
+{n:'Travesías populares',q:'De unos cientos de metros a muchos kilómetros, abiertas a aficionados.',c:'Sobre todo en verano'}],
+cifras:[
+{n:'Distancia olímpica',v:'10 km',d:'Unas dos horas para los mejores.',f:3},
+{n:'Agua permitida',v:'16 a 31 °C',d:'En competición de World Aquatics.',f:3},
+{n:'Ahorro a rueda',v:'≈ 20 %',d:'Menos resistencia justo detrás de los pies.',f:5},
+{n:'Canal de la Mancha',v:'34 km',d:'En línea recta. Las corrientes obligan a nadar más.',f:2},
+{n:'Edad mínima',v:'14 años',d:'En pruebas de World Aquatics.',f:3}],
+vigentes:[
+{n:'Campeona olímpica de 10 km',v:'Sharon van Rouwendaal',d:'Países Bajos. París, 2024.',f:7,revisada:'2026-12-31'},
+{n:'Campeón olímpico de 10 km',v:'Kristóf Rasovszky',d:'Hungría. París, 2024.',f:7,revisada:'2026-12-31'},
+{n:'Campeona del mundo de 10 km',v:'Moesha Johnson',d:'Australia. Singapur, 2025. Ganó también los 5 km.',f:8,revisada:'2026-12-31'},
+{n:'Campeón del mundo de 10 km',v:'Florian Wellbrock',d:'Alemania. Singapur, 2025. Ganó también 5 km, 3 km y el relevo mixto.',f:8,revisada:'2026-12-31'}],
+practica:{t:'La primera travesía',p:['Iker, inventado, nada 1.500 metros en piscina en 30 minutos. Se apunta a una travesía de la misma distancia. En el agua zigzaguea y su reloj marca 1.650 metros.',{nota:'Nunca nades solo en aguas abiertas. Usa un gorro de color vivo y una boya de seguridad, elige una zona vigilada, mira el parte del mar y entra poco a poco. El agua fría puede cortar la respiración al entrar. Si pasa, flota boca arriba hasta recuperarla. Si tiritas o te sientes torpe, sal.'}],preguntas:[
+['Al mismo ritmo, ¿cuánto tarda?',['Va a 2 minutos cada 100 metros. 16,5 × 2 = **33 minutos**. Los tres de más vienen del zigzag, no de la forma física.']],
+['¿Qué entrenaría?',['La orientación: en piscina, levantar los ojos cada seis u ocho brazadas sin perder la postura.','También salidas en grupo y nado a rueda con compañeros. En el mar, con gente, puede practicar buscando una referencia fija en tierra.']]]},
+ejercicios:[
+{p:'El primero termina 10 kilómetros en 1 h 55 min. Con 15 minutos de margen por cada 5 kilómetros, ¿cuántos minutos en total tiene el resto para llegar?',r:145,u:'min',tol:.1,pista:'Suma 30 minutos al tiempo del ganador.',sol:'115 + 30 = **145 minutos**, es decir, 2 h 25 min.'},
+{p:'Wellbrock nadó 10 kilómetros en 1 h 55 min 18 s. ¿Cuántos segundos son por cada 100 metros?',r:69.2,u:'s',tol:.2,pista:'Son 6.918 segundos y cien tramos.',sol:'6.918 / 100 = **69,2 segundos**.'},
+{p:'Una travesía mide 2.000 metros y nadas 2.160. ¿Qué porcentaje has nadado de más?',r:8,u:'%',tol:.1,pista:'Divide los metros de más entre 2.000.',sol:'160 / 2.000 = **8 %**.'}],
+abierta:{p:'Una amiga nada muy bien en piscina y quiere cruzar una bahía de 2 kilómetros el sábado, sola y al amanecer. ¿Qué le dirías?',
+rubrica:['Le digo con claridad que no vaya sola.','Hablo de temperatura, corrientes y tráfico de barcos.','Propongo una alternativa concreta.','Reconozco lo que ya sabe hacer.'],
+modelo:'Le diría que tiene nivel para nadar la distancia, pero que ese no es el riesgo principal. Sola no debe ir: un calambre o una corriente se resuelven con ayuda y se complican sin ella. Al amanecer, además, se la ve peor y puede haber barcos. Le propondría empezar dentro de una zona balizada, con otra persona a su nivel o con alguien en kayak, una boya de seguridad y un gorro de color vivo. Antes preguntaría a los socorristas o al club local por las corrientes y miraría la temperatura del agua, porque nadar a 16 grados no se parece a hacerlo a 26. También haría dos o tres baños cortos, para practicar la orientación y acostumbrarse. Si sale bien, puede cruzar la bahía en una travesía organizada, con embarcaciones de apoyo. No se trata de quitarle el plan, sino de hacerlo con margen.'},
+resumen:['La distancia olímpica es de 10 kilómetros.','Se compite con el agua entre 16 y 31 grados.','Ir a rueda ahorra alrededor de un 20 % de resistencia.','Mirar bien evita nadar metros de más.','El neopreno tiene normas distintas en natación y triatlón.','No se nada solo en aguas abiertas.'],
+vocabulario:[['Travesía','Prueba o recorrido a nado en un medio natural.'],['Boya','Marca flotante que señala el recorrido o hace visible al nadador.'],['Ir a rueda','Nadar en la estela de otra persona para gastar menos.'],['Pértiga','Vara con la que se ofrece bebida desde una plataforma.'],['Neopreno','Traje que abriga y ayuda a flotar.'],['Transpondedor','Aparato que registra los tiempos de paso.']],
+test:[
+['¿Qué distancia se nada en los Juegos?',['5 kilómetros','10 kilómetros','25 kilómetros'],1,'Es prueba olímpica desde 2008.'],
+['¿Dónde se ahorra más al ir a rueda?',['Justo detrás de los pies','A dos metros por un lado','Delante del grupo'],0,'La resistencia baja alrededor de un 20 %.'],
+['Con el agua a 17 °C en una prueba de World Aquatics, el neopreno…',['Está prohibido','Es decisión de cada uno','Es obligatorio'],2,'Lo es por debajo de 18 grados.'],
+['¿Qué significa la bandera roja?',['Descalificación','Última vuelta','Primera advertencia'],0,'Llega tras una amarilla.'],
+['¿Cómo se busca la boya sin perder la postura?',['Nadando a espalda','Asomando solo los ojos','Parándose cada 50 metros'],1,'Se respira después, de lado.'],
+['¿Quién fue la primera mujer en cruzar a nado el canal de la Mancha?',['Moesha Johnson','Katie Ledecky','Gertrude Ederle'],2,'Lo hizo en 1926.']],
+fuentes:[
+['Wikipedia. Natación en aguas abiertas','https://en.wikipedia.org/wiki/Open_water_swimming'],
+['Wikipedia. Maratón de natación','https://en.wikipedia.org/wiki/Marathon_swimming'],
+['World Aquatics. Reglamento de aguas abiertas 2025','https://cdn.rfen.es/sectionFiles/1743674623_5843.pdf'],
+['World Aquatics (2025). La eliminatoria de 3 km debuta en Singapur','https://www.worldaquatics.com/news/4316292/3km-knockout-sprints-to-make-world-aquatics-championship-debut-in-singapore'],
+['Chatard y Wilson (2003). Distancia al nadar a rueda','https://pubmed.ncbi.nlm.nih.gov/12840639/'],
+['European Aquatics (2026). Los 10 km del Europeo de París','https://europeanaquatics.org/paris-2026-wellbrock-and-taddeucci-take-10km-titles-as-open-water-swimming-programme-begins-with-a-bang/'],
+['World Aquatics (2024). Resumen de los 10 km de París','https://www.worldaquatics.com/news/4079772/marathon-swimming-review-rouwendaal-and-rasovszky-clinch-golds-over-training-partners'],
+['World Aquatics (2025). Resumen del Mundial de Singapur','https://www.worldaquatics.com/news/4332929/final-wrap']]})
