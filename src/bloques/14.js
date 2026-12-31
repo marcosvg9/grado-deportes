@@ -41,7 +41,7 @@ test:[
 ['¿Qué dato de contexto conviene separar en un goleador?',['Los penaltis','El color de las botas','El número de la camiseta'],0,'Son ocasiones mucho más fáciles que el resto.'],
 ['Ribéry y Robben enseñan que…',['Solo cuentan los goles totales','Quien más juega es siempre mejor','Los minutos cambian la comparación'],2,'Ribéry había jugado más del doble.']],
 fuentes:[
-['Hudl. Introducción a la métrica por 90 minutos','https://www.hudl.com/blog/an-introduction-to-the-per-90-metric'],
+['StatsBomb. Introducción a la métrica por 90 minutos','https://blogarchive.statsbomb.com/articles/soccer/an-introduction-to-the-per-90-metric/'],
 ['FanGraphs. Tamaño de la muestra','https://library.fangraphs.com/principles/sample-size']]})
 
 ampliar('14.02',{
@@ -86,7 +86,7 @@ test:[
 ['Dos tiros independientes de 0,50. ¿Probabilidad de marcar al menos uno?',['50 %','100 %','75 %'],2,'1 − 0,5 × 0,5 = 0,75.']],
 fuentes:[
 ['Opta Analyst. Qué son los goles esperados','https://theanalyst.com/articles/what-is-expected-goals-xg'],
-['Stats Perform. Goles esperados','https://www.statsperform.com/resource/expected-goals-xg/']]})
+['Stats Perform. Goles esperados','https://www.statsperform.com/resource/expected-goals-xg-the-football-metric-changing-analysis-betting-and-fan-engagement/']]})
 
 ampliar('14.03',{
 tipo:'tema',minutos:40,
@@ -103,7 +103,7 @@ desarrollo:[
 {t:'Dar valor al camino: xT',p:['El **xT**, o amenaza esperada, divide el campo en casillas. Cada casilla recibe un valor: la probabilidad de que una posesión que está ahí acabe en gol más adelante. Cerca del área vale mucho y en tu propio campo, poco.','Una acción que mueve el balón vale la **diferencia** entre la casilla de llegada y la de salida.[^2]',
 {pasos:[['Salida','El balón está en una casilla que vale 0,02.'],['Pase','Llega a otra que vale 0,09.'],['Valor','La acción suma 0,09 − 0,02 = 0,07.']]},
 'Los valores del ejemplo son inventados. Es una idea clara y fácil de explicar. A cambio, no puntúa una entrada ni una intercepción, y no castiga del todo el riesgo de perder el balón.[^2]']},
-{t:'Dar valor a todo: VAEP',p:['El **VAEP** mira las tres últimas acciones y estima dos probabilidades para las diez siguientes: marcar y encajar. El valor de la situación es la primera menos la segunda. Si una acción mejora ese saldo, suma. Si lo empeora, resta.[^2]',
+{t:'Dar valor a todo: VAEP',p:['El **VAEP** mira las tres últimas acciones, con datos como el tiempo que queda, y estima dos probabilidades para las próximas acciones: marcar y encajar. El valor de la situación es la primera menos la segunda. Si una acción mejora ese saldo, suma. Si lo empeora, resta.[^2]',
 {tabla:{cab:['','xT','VAEP'],filas:[['Qué mira','Dónde está el balón','Las tres últimas acciones'],['Qué acciones valora','Las que mueven el balón de zona','Todas, también defensivas'],['Riesgo de encajar','No lo mide','Sí'],['Facilidad para explicarlo','Alta','Baja'],['A quién favorece','Creadores de juego','Delanteros']],pie:'Comparación de la Universidad de Lovaina.[^2]'}},
 'Con los mismos partidos, los dos modelos ordenan a los jugadores de forma distinta. No es un fallo: responden a preguntas distintas.']},
 {t:'Lo que no aparece',p:['Estos cálculos suelen usar **datos de eventos**: una lista de lo que pasa con el balón. No saben dónde estaban los demás. Un desmarque que arrastra a dos defensas vale cero. Un pase fácil y uno entre cuatro rivales pueden recibir la misma nota.','El defensa que evita el problema colocándose bien tampoco aparece, porque no llega a hacer nada que se anote. Para eso hacen falta los datos de posición de [[14.10]].']}],
@@ -130,7 +130,7 @@ test:[
 ['Rival: 180 pases. Acciones defensivas: 15. ¿PPDA?',['8','15','12'],2,'180 / 15 = 12.']],
 fuentes:[
 ['Premier League. Qué son los pases por acción defensiva','https://www.premierleague.com/en/news/4250153/passes-per-defensive-action-explained'],
-['Universidad de Lovaina. Comparación crítica de xT y VAEP','https://dtai.cs.kuleuven.be/sports/blog/valuing-on-the-ball-actions-in-soccer-a-critical-comparison-of-xt-and-vaep']]})
+['Van Roy y otros (2020). Comparación crítica de xT y VAEP','https://tomdecroos.github.io/reports/xt_vs_vaep.pdf']]})
 
 ampliar('14.04',{
 tipo:'tema',minutos:40,
@@ -145,7 +145,7 @@ desarrollo:[
 'La **eficiencia ofensiva** son los puntos por cada 100 posesiones. Permite comparar a un equipo que corre con otro que juega despacio.[^1]']},
 {t:'El tiro efectivo',p:['El porcentaje de tiro clásico trata igual un triple y una bandeja. El **tiro efectivo** (eFG%) da un 50 % más de valor al triple, porque da un 50 % más de puntos.[^2]',
 {cita:'eFG% = (canastas + 0,5 × triples) / tiros intentados',de:'Las canastas incluyen los triples'},
-{tabla:{cab:['Jugadora inventada','Canastas','Triples','Intentos','Clásico','Efectivo'],filas:[['Ona','8','0','16','50 %','50 %'],['Mireia','7','4','16','43,8 %','56,3 %']]}},
+{tabla:{cab:['16 tiros','Canastas (triples)','Clásico','Efectivo'],filas:[['Ona','8 (0)','50 %','50 %'],['Mireia','7 (4)','43,8 %','56,3 %']],pie:'Jugadoras inventadas.'}},
 'Mireia mete una canasta menos y suma 18 puntos por los 16 de Ona. El porcentaje clásico las ordenaba al revés.','El **tiro real** (TS%) añade los tiros libres: puntos / (2 × (intentos + 0,44 × tiros libres)).[^1] Es útil para quien vive en la línea de personal.']},
 {t:'Los cuatro factores',p:['El analista Dean Oliver los popularizó. Se calculan para el ataque y para la defensa.[^2]',
 {tabla:{cab:['Factor','Cómo se mide','Peso de Oliver'],filas:[['Tiro','eFG%','40 %'],['Pérdidas','Pérdidas / (tiros + 0,44 × libres + pérdidas)','25 %'],['Rebote','Rebotes ofensivos / los disponibles','20 %'],['Tiros libres','Libres metidos / tiros de campo','15 %']],pie:'Pesos aproximados según Basketball-Reference.[^2]'}},
