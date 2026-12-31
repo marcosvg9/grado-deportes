@@ -1,0 +1,9 @@
+seccion('acerca',{orden:900,pintar(){
+  main.innerHTML=`<article class="fa"><h1>Fuentes y método</h1>
+  <h2>Cómo se escriben las fichas</h2>
+  <ul><li>Cada cifra enlaza la fuente que la respalda. Se prefieren el reglamento y la federación de cada deporte.</li><li>Los récords, los campeones y los calendarios llevan el día en que se comprobaron. A los seis meses la web avisa de que pueden haber cambiado.</li><li>Si dos fuentes no coinciden, la ficha lo dice. Si algo no se ha podido comprobar, no aparece.</li><li>Los casos de las prácticas son inventados cuando lo indica el enunciado.</li></ul>
+  <p>Las ha redactado una inteligencia artificial, Claude, a partir de las fuentes que cita cada una. Puede haber errores. Antes de competir, consulta el reglamento vigente de tu prueba.</p>
+  <h2>Salud</h2><p>Los bloques de entrenamiento, nutrición y lesiones explican conceptos. No sustituyen a un profesional sanitario ni a un entrenador.</p>
+  <h2>Medidas de la portada</h2><p>Los campos están dibujados a la misma escala con las medidas que recogen <a href="https://en.wikipedia.org/wiki/Football_pitch" target="_blank" rel="noopener noreferrer">fútbol ↗</a>, <a href="https://en.wikipedia.org/wiki/Field_hockey" target="_blank" rel="noopener noreferrer">hockey hierba ↗</a>, <a href="https://en.wikipedia.org/wiki/Handball" target="_blank" rel="noopener noreferrer">balonmano ↗</a>, <a href="https://en.wikipedia.org/wiki/Basketball_court" target="_blank" rel="noopener noreferrer">baloncesto ↗</a> y <a href="https://en.wikipedia.org/wiki/Padel" target="_blank" rel="noopener noreferrer">pádel ↗</a> en Wikipedia.</p>
+  <h2>Tus datos</h2><p>Tu progreso y tus respuestas se guardan solo en este navegador. La web no tiene cuentas ni envía nada. Puedes descargar una copia en <a href="#progreso">Mi progreso</a>.</p></article>`
+}})
