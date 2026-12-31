@@ -222,36 +222,36 @@
 
 ### 13. Fisiología, nutrición y lesiones
 
-- [ ] 13.01 De dónde sale la energía: los tres sistemas
-- [ ] 13.02 Corazón, pulmones y consumo de oxígeno
-- [ ] 13.03 Músculo, fuerza y potencia
-- [ ] 13.04 Adaptación: carga, descanso y mejora
-- [ ] 13.05 Fatiga, sueño y recuperación
-- [ ] 13.06 Hidratos, grasas y proteínas
-- [ ] 13.07 Comer y beber en competición
-- [ ] 13.08 Calor, frío y altitud
-- [ ] 13.09 Suplementos: qué tiene pruebas y qué no
-- [ ] 13.10 Baja disponibilidad energética
-- [ ] 13.11 Lesiones de músculo, tendón y hueso
-- [ ] 13.12 Rodilla y tobillo
-- [ ] 13.13 Conmociones cerebrales
-- [ ] 13.14 Prevenir y volver a competir
-- [ ] 13.15 Crecimiento, edad y ciclo menstrual
+- [x] 13.01 De dónde sale la energía: los tres sistemas
+- [x] 13.02 Corazón, pulmones y consumo de oxígeno
+- [x] 13.03 Músculo, fuerza y potencia
+- [x] 13.04 Adaptación: carga, descanso y mejora
+- [x] 13.05 Fatiga, sueño y recuperación
+- [x] 13.06 Hidratos, grasas y proteínas
+- [x] 13.07 Comer y beber en competición
+- [x] 13.08 Calor, frío y altitud
+- [x] 13.09 Suplementos: qué tiene pruebas y qué no
+- [x] 13.10 Baja disponibilidad energética
+- [x] 13.11 Lesiones de músculo, tendón y hueso
+- [x] 13.12 Rodilla y tobillo
+- [x] 13.13 Conmociones cerebrales
+- [x] 13.14 Prevenir y volver a competir
+- [x] 13.15 Crecimiento, edad y ciclo menstrual
 
 ### 14. Analítica de datos
 
-- [ ] 14.01 Leer un dato deportivo: muestra, contexto y tasa
-- [ ] 14.02 Goles esperados: xG
-- [ ] 14.03 Más allá del xG: posesión, presión y valor de cada acción
-- [ ] 14.04 Baloncesto: tiro efectivo y cuatro factores
-- [ ] 14.05 Baloncesto: PER y otras métricas de jugador
-- [ ] 14.06 Béisbol: el origen de la analítica moderna
-- [ ] 14.07 Carga de entrenamiento: interna y externa
-- [ ] 14.08 Forma, fatiga y sus modelos: CTL, ATL y ACWR
-- [ ] 14.09 Potencia y ritmo: curvas de rendimiento
-- [ ] 14.10 GPS y seguimiento con cámaras
-- [ ] 14.11 Clasificaciones Elo y pronósticos
-- [ ] 14.12 Regresión a la media y otras trampas
+- [x] 14.01 Leer un dato deportivo: muestra, contexto y tasa
+- [x] 14.02 Goles esperados: xG
+- [x] 14.03 Más allá del xG: posesión, presión y valor de cada acción
+- [x] 14.04 Baloncesto: tiro efectivo y cuatro factores
+- [x] 14.05 Baloncesto: PER y otras métricas de jugador
+- [x] 14.06 Béisbol: el origen de la analítica moderna
+- [x] 14.07 Carga de entrenamiento: interna y externa
+- [x] 14.08 Forma, fatiga y sus modelos: CTL, ATL y ACWR
+- [x] 14.09 Potencia y ritmo: curvas de rendimiento
+- [x] 14.10 GPS y seguimiento con cámaras
+- [x] 14.11 Clasificaciones Elo y pronósticos
+- [x] 14.12 Regresión a la media y otras trampas
 
 ### 15. Economía del deporte
 
