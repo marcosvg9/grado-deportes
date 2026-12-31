@@ -115,23 +115,23 @@
 
 ### 07. Resistencia y triatlón
 
-- [ ] 07.01 Qué es la resistencia: VO₂ máx., umbral y economía
-- [ ] 07.02 Umbrales: lactato, ventilación y potencia crítica
-- [ ] 07.03 Zonas de entrenamiento: pulso, ritmo y potencia
-- [ ] 07.04 Cuánto suave y cuánto fuerte: distribución de la intensidad
-- [ ] 07.05 Periodización: de la temporada a la semana
-- [ ] 07.06 Puesta a punto y ritmo de carrera
-- [ ] 07.07 Ciclismo en carretera (deporte)
-- [ ] 07.08 Ciclismo: grandes vueltas, clásicas y trabajo de equipo
-- [ ] 07.09 Ciclismo en pista (deporte)
-- [ ] 07.10 Bicicleta de montaña, gravel y ciclocrós (deporte)
-- [ ] 07.11 Maratón y carrera en ruta (deporte)
-- [ ] 07.12 Trail y ultrafondo (deporte)
+- [x] 07.01 Qué es la resistencia: VO₂ máx., umbral y economía
+- [x] 07.02 Umbrales: lactato, ventilación y potencia crítica
+- [x] 07.03 Zonas de entrenamiento: pulso, ritmo y potencia
+- [x] 07.04 Cuánto suave y cuánto fuerte: distribución de la intensidad
+- [x] 07.05 Periodización: de la temporada a la semana
+- [x] 07.06 Puesta a punto y ritmo de carrera
+- [x] 07.07 Ciclismo en carretera (deporte)
+- [x] 07.08 Ciclismo: grandes vueltas, clásicas y trabajo de equipo
+- [x] 07.09 Ciclismo en pista (deporte)
+- [x] 07.10 Bicicleta de montaña, gravel y ciclocrós (deporte)
+- [x] 07.11 Maratón y carrera en ruta (deporte)
+- [x] 07.12 Trail y ultrafondo (deporte)
 - [x] 07.13 Triatlón (deporte)
-- [ ] 07.14 Triatlón: transiciones, ir a rueda y sesiones combinadas
-- [ ] 07.15 Media y larga distancia: 70.3 e Ironman
-- [ ] 07.16 Duatlón, acuatlón, SwimRun y triatlón de invierno (deporte)
-- [ ] 07.17 Paratriatlón (deporte)
+- [x] 07.14 Triatlón: transiciones, ir a rueda y sesiones combinadas
+- [x] 07.15 Media y larga distancia: 70.3 e Ironman
+- [x] 07.16 Duatlón, acuatlón, SwimRun y triatlón de invierno (deporte)
+- [x] 07.17 Paratriatlón (deporte)
 
 ## IV. Agua y nieve
 
