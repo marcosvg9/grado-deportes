@@ -11,18 +11,18 @@
 
 ### 01. Fútbol, fútbol sala y fútbol playa
 
-- [ ] 01.01 Fútbol (deporte)
-- [ ] 01.02 Reglas a fondo: fuera de juego, manos y ventaja
-- [ ] 01.03 Sistemas de juego y evolución táctica
-- [ ] 01.04 Fases del juego: ataque, defensa y transiciones
-- [ ] 01.05 Balón parado y juego del portero
-- [ ] 01.06 Mundiales y torneos de selecciones
-- [ ] 01.07 Competiciones europeas de clubes
-- [ ] 01.08 Fútbol femenino
-- [ ] 01.09 Fútbol en España: ligas, Copa y cantera
-- [ ] 01.10 Fútbol sala (deporte)
-- [ ] 01.11 Fútbol playa (deporte)
-- [ ] 01.12 Fútbol en América, África y Asia
+- [x] 01.01 Fútbol (deporte)
+- [x] 01.02 Reglas a fondo: fuera de juego, manos y ventaja
+- [x] 01.03 Sistemas de juego y evolución táctica
+- [x] 01.04 Fases del juego: ataque, defensa y transiciones
+- [x] 01.05 Balón parado y juego del portero
+- [x] 01.06 Mundiales y torneos de selecciones
+- [x] 01.07 Competiciones europeas de clubes
+- [x] 01.08 Fútbol femenino
+- [x] 01.09 Fútbol en España: ligas, Copa y cantera
+- [x] 01.10 Fútbol sala (deporte)
+- [x] 01.11 Fútbol playa (deporte)
+- [x] 01.12 Fútbol en América, África y Asia
 
 ### 02. Otros deportes de equipo
 
