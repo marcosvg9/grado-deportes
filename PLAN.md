@@ -26,22 +26,22 @@
 
 ### 02. Otros deportes de equipo
 
-- [ ] 02.01 Baloncesto (deporte)
-- [ ] 02.02 Baloncesto: espacios, bloqueo directo y defensas
-- [ ] 02.03 Baloncesto: NBA, Euroliga, ACB y selecciones
-- [ ] 02.04 Baloncesto 3x3 (deporte)
-- [ ] 02.05 Balonmano (deporte)
-- [ ] 02.06 Voleibol (deporte)
-- [ ] 02.07 Vóley playa (deporte)
-- [ ] 02.08 Rugby a quince (deporte)
-- [ ] 02.09 Rugby a siete y rugby a trece (deporte)
-- [ ] 02.10 Fútbol americano (deporte)
-- [ ] 02.11 Fútbol americano: formaciones, jugadas y reloj
-- [ ] 02.12 Béisbol y sófbol (deporte)
-- [ ] 02.13 Críquet (deporte)
-- [ ] 02.14 Críquet: test, un día y T20
-- [ ] 02.15 Waterpolo (deporte)
-- [ ] 02.16 Qué comparten los deportes de equipo: espacio, tiempo y marcador
+- [x] 02.01 Baloncesto (deporte)
+- [x] 02.02 Baloncesto: espacios, bloqueo directo y defensas
+- [x] 02.03 Baloncesto: NBA, Euroliga, ACB y selecciones
+- [x] 02.04 Baloncesto 3x3 (deporte)
+- [x] 02.05 Balonmano (deporte)
+- [x] 02.06 Voleibol (deporte)
+- [x] 02.07 Vóley playa (deporte)
+- [x] 02.08 Rugby a quince (deporte)
+- [x] 02.09 Rugby a siete y rugby a trece (deporte)
+- [x] 02.10 Fútbol americano (deporte)
+- [x] 02.11 Fútbol americano: formaciones, jugadas y reloj
+- [x] 02.12 Béisbol y sófbol (deporte)
+- [x] 02.13 Críquet (deporte)
+- [x] 02.14 Críquet: test, un día y T20
+- [x] 02.15 Waterpolo (deporte)
+- [x] 02.16 Qué comparten los deportes de equipo: espacio, tiempo y marcador
 
 ### 03. Hockey hierba, hielo y patines
 
