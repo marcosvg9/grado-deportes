@@ -3,7 +3,7 @@ name: Comprobar y publicar la web
 on:
   workflow_dispatch:
   push:
-    branches: [main, borrador]
+    branches: [main]
   pull_request:
 
 permissions:
@@ -28,12 +28,10 @@ jobs:
           name: github-pages
           path: dist
 
-  # Publicación APAGADA hasta que se decida publicar: cada subida se comprueba, pero la web
-  # no sale. Para encenderla, cambia la línea «if: false» por:
-  #   if: github.event_name != 'pull_request' && !github.event.repository.private
+  # Publica cada subida a main que pase las comprobaciones. En las demás ramas solo se comprueba.
   publicar:
     needs: preparar
-    if: false
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && !github.event.repository.private
     runs-on: ubuntu-latest
     permissions:
       pages: write

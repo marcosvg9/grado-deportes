@@ -10,7 +10,7 @@ Web de estudio sobre deportes: reglas, técnica, táctica, historia, fisiología
 - Rutas, buscador, repaso espaciado, exámenes, respuestas escritas y copia de seguridad del progreso.
 - Uso sin conexión y tema oscuro.
 
-Las marcas `[x]` del plan indican las fichas escritas.
+Las marcas `[x]` del plan indican las fichas publicadas.
 
 ## Uso local
 
@@ -48,4 +48,4 @@ El progreso se guarda en el navegador con claves que empiezan por `grado-deporte
 
 ## Publicación
 
-GitHub Actions comprueba cada subida a `main`. La publicación en GitHub Pages está apagada por ahora: se enciende en el trabajo `publicar` de `.github/workflows/deploy.yml`, donde se explica qué línea cambiar. El flujo «Revisar enlaces» prueba las direcciones externas el día 1 de cada mes y lista los datos con más de seis meses sin comprobar.
+GitHub Actions comprueba cada subida a `main` y, si todo pasa, publica `dist/` en GitHub Pages: <https://marcosvg9.github.io/grado-deportes/>. El flujo «Revisar enlaces» prueba las direcciones externas el día 1 de cada mes y lista los datos con más de seis meses sin comprobar.
