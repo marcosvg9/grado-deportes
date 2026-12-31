@@ -795,7 +795,7 @@ fuentes:[
 ['Oceania Triathlon. San Diego, la cuna del triatlón','https://oceania.triathlon.org/news/san-diego---the-birthplace-of-triathlon'],
 ['Wikipedia. Triathlon: precedentes franceses y fundación','https://en.wikipedia.org/wiki/Triathlon'],
 ['Wikipedia. Medallistas olímpicos de triatlón','https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_triathlon'],
-['World Triathlon. Crónica y resultados de París 2024','https://americas.triathlon.org/news/article/alex_yee_summons_enormous_comeback_to_win_paris_2024_olympic_gold'],
+['World Triathlon. Crónica y resultados de París 2024','https://triathlon.org/news/alex-yee-summons-enormous-comeback-to-win-remarkable-paris-2024-olympic-gold'],
 ['Wikipedia. Campeones de las Series Mundiales','https://en.wikipedia.org/wiki/World_Triathlon_Championship_Series'],
 ['World Triathlon. Final de Pontevedra 2026','https://triathlon.org/news/five-things-we-took-away-from-wtcs-pontevedra-2026'],
 ['Wikipedia. Mundial de Ironman','https://en.wikipedia.org/wiki/Ironman_World_Championship'],
