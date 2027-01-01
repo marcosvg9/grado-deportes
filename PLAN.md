@@ -60,19 +60,19 @@
 
 ### 04. Raqueta, pala y pelota
 
-- [ ] 04.01 Tenis (deporte)
-- [ ] 04.02 Tenis: superficies, saque y patrones de juego
-- [ ] 04.03 Tenis: Grand Slams, circuitos y clasificación
-- [ ] 04.04 Pádel (deporte)
-- [ ] 04.05 Pádel: paredes, red y juego en pareja
-- [ ] 04.06 Bádminton (deporte)
-- [ ] 04.07 Tenis de mesa (deporte)
-- [ ] 04.08 Tenis de mesa: efectos, gomas y empuñaduras
-- [ ] 04.09 Squash (deporte)
-- [ ] 04.10 Pelota vasca (deporte)
-- [ ] 04.11 Pelota vasca: mano, pala, remonte y cesta punta
-- [ ] 04.12 Pickleball y tenis playa (deporte)
-- [ ] 04.13 Física del golpe: efecto, bote y raqueta
+- [x] 04.01 Tenis (deporte)
+- [x] 04.02 Tenis: superficies, saque y patrones de juego
+- [x] 04.03 Tenis: Grand Slams, circuitos y clasificación
+- [x] 04.04 Pádel (deporte)
+- [x] 04.05 Pádel: paredes, red y juego en pareja
+- [x] 04.06 Bádminton (deporte)
+- [x] 04.07 Tenis de mesa (deporte)
+- [x] 04.08 Tenis de mesa: efectos, gomas y empuñaduras
+- [x] 04.09 Squash (deporte)
+- [x] 04.10 Pelota vasca (deporte)
+- [x] 04.11 Pelota vasca: mano, pala, remonte y cesta punta
+- [x] 04.12 Pickleball y tenis playa (deporte)
+- [x] 04.13 Física del golpe: efecto, bote y raqueta
 
 ### 05. Motor
 
