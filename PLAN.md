@@ -95,23 +95,23 @@
 
 ### 06. Atletismo y gimnasia
 
-- [ ] 06.01 Atletismo (deporte)
-- [ ] 06.02 Velocidad y relevos
-- [ ] 06.03 Vallas y obstáculos
-- [ ] 06.04 Medio fondo y fondo en pista
-- [ ] 06.05 Marcha (deporte)
-- [ ] 06.06 Campo a través (deporte)
-- [ ] 06.07 Saltos de altura y pértiga
-- [ ] 06.08 Longitud y triple salto
-- [ ] 06.09 Lanzamientos de peso y disco
-- [ ] 06.10 Lanzamientos de jabalina y martillo
-- [ ] 06.11 Pruebas combinadas: decatlón y heptatlón
-- [ ] 06.12 Récords: viento, altitud, zapatillas y cronometraje
-- [ ] 06.13 Gimnasia artística (deporte)
-- [ ] 06.14 Gimnasia artística: aparatos y elementos
-- [ ] 06.15 Gimnasia rítmica (deporte)
-- [ ] 06.16 Gimnasia en trampolín (deporte)
-- [ ] 06.17 Cómo se puntúa la gimnasia: dificultad y ejecución
+- [x] 06.01 Atletismo (deporte)
+- [x] 06.02 Velocidad y relevos
+- [x] 06.03 Vallas y obstáculos
+- [x] 06.04 Medio fondo y fondo en pista
+- [x] 06.05 Marcha (deporte)
+- [x] 06.06 Campo a través (deporte)
+- [x] 06.07 Saltos de altura y pértiga
+- [x] 06.08 Longitud y triple salto
+- [x] 06.09 Lanzamientos de peso y disco
+- [x] 06.10 Lanzamientos de jabalina y martillo
+- [x] 06.11 Pruebas combinadas: decatlón y heptatlón
+- [x] 06.12 Récords: viento, altitud, zapatillas y cronometraje
+- [x] 06.13 Gimnasia artística (deporte)
+- [x] 06.14 Gimnasia artística: aparatos y elementos
+- [x] 06.15 Gimnasia rítmica (deporte)
+- [x] 06.16 Gimnasia en trampolín (deporte)
+- [x] 06.17 Cómo se puntúa la gimnasia: dificultad y ejecución
 
 ### 07. Resistencia y triatlón
 
