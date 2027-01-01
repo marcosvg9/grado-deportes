@@ -45,16 +45,16 @@
 
 ### 03. Hockey hierba, hielo y patines
 
-- [ ] 03.01 Hockey hierba (deporte)
-- [ ] 03.02 Hockey hierba: penalti córner y táctica
-- [ ] 03.03 Hockey sala (deporte)
-- [ ] 03.04 Hockey sobre hielo (deporte)
-- [ ] 03.05 Hockey sobre hielo: líneas, superioridades y portero
-- [ ] 03.06 NHL, Mundiales y torneo olímpico
-- [ ] 03.07 Hockey sobre patines (deporte)
-- [ ] 03.08 Hockey sobre patines en España, Portugal, Italia y Argentina
-- [ ] 03.09 Hockey línea (deporte)
-- [ ] 03.10 Palo, bola y disco: material y física comparados
+- [x] 03.01 Hockey hierba (deporte)
+- [x] 03.02 Hockey hierba: penalti córner y táctica
+- [x] 03.03 Hockey sala (deporte)
+- [x] 03.04 Hockey sobre hielo (deporte)
+- [x] 03.05 Hockey sobre hielo: líneas, superioridades y portero
+- [x] 03.06 NHL, Mundiales y torneo olímpico
+- [x] 03.07 Hockey sobre patines (deporte)
+- [x] 03.08 Hockey sobre patines en España, Portugal, Italia y Argentina
+- [x] 03.09 Hockey línea (deporte)
+- [x] 03.10 Palo, bola y disco: material y física comparados
 
 ## II. Raqueta y motor
 
