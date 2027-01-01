@@ -76,20 +76,20 @@
 
 ### 05. Motor
 
-- [ ] 05.01 Fórmula 1 (deporte)
-- [ ] 05.02 Fórmula 1: aerodinámica, neumáticos y estrategia
-- [ ] 05.03 Fórmula 1: reglamento técnico y límite de gasto
-- [ ] 05.04 MotoGP (deporte)
-- [ ] 05.05 MotoGP: pilotaje, electrónica y neumáticos
-- [ ] 05.06 Rallies (deporte)
-- [ ] 05.07 Rallies: notas, copiloto y superficies
-- [ ] 05.08 Resistencia: WEC y 24 Horas de Le Mans (deporte)
-- [ ] 05.09 Raids y Rally Dakar (deporte)
-- [ ] 05.10 Motocross, enduro y trial (deporte)
-- [ ] 05.11 Karting y categorías de formación
-- [ ] 05.12 IndyCar, NASCAR y Fórmula E (deporte)
-- [ ] 05.13 Seguridad: circuitos, casco, HANS y halo
-- [ ] 05.14 Telemetría: leer una vuelta
+- [x] 05.01 Fórmula 1 (deporte)
+- [x] 05.02 Fórmula 1: aerodinámica, neumáticos y estrategia
+- [x] 05.03 Fórmula 1: reglamento técnico y límite de gasto
+- [x] 05.04 MotoGP (deporte)
+- [x] 05.05 MotoGP: pilotaje, electrónica y neumáticos
+- [x] 05.06 Rallies (deporte)
+- [x] 05.07 Rallies: notas, copiloto y superficies
+- [x] 05.08 Resistencia: WEC y 24 Horas de Le Mans (deporte)
+- [x] 05.09 Raids y Rally Dakar (deporte)
+- [x] 05.10 Motocross, enduro y trial (deporte)
+- [x] 05.11 Karting y categorías de formación
+- [x] 05.12 IndyCar, NASCAR y Fórmula E (deporte)
+- [x] 05.13 Seguridad: circuitos, casco, HANS y halo
+- [x] 05.14 Telemetría: leer una vuelta
 
 ## III. Atletismo, gimnasia y resistencia
 
