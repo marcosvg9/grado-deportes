@@ -153,19 +153,19 @@
 
 ### 09. Deportes de invierno
 
-- [ ] 09.01 Esquí alpino (deporte)
-- [ ] 09.02 Esquí alpino: descenso, gigante y eslalon
-- [ ] 09.03 Esquí de fondo (deporte)
-- [ ] 09.04 Saltos de esquí y combinada nórdica (deporte)
-- [ ] 09.05 Esquí acrobático (deporte)
-- [ ] 09.06 Esquí de montaña (deporte)
-- [ ] 09.07 Snowboard (deporte)
-- [ ] 09.08 Biatlón (deporte)
-- [ ] 09.09 Patinaje de velocidad y pista corta (deporte)
-- [ ] 09.10 Patinaje artístico (deporte)
-- [ ] 09.11 Curling (deporte)
-- [ ] 09.12 Bobsleigh, luge y skeleton (deporte)
-- [ ] 09.13 Nieve, hielo y material
+- [x] 09.01 Esquí alpino (deporte)
+- [x] 09.02 Esquí alpino: descenso, gigante y eslalon
+- [x] 09.03 Esquí de fondo (deporte)
+- [x] 09.04 Saltos de esquí y combinada nórdica (deporte)
+- [x] 09.05 Esquí acrobático (deporte)
+- [x] 09.06 Esquí de montaña (deporte)
+- [x] 09.07 Snowboard (deporte)
+- [x] 09.08 Biatlón (deporte)
+- [x] 09.09 Patinaje de velocidad y pista corta (deporte)
+- [x] 09.10 Patinaje artístico (deporte)
+- [x] 09.11 Curling (deporte)
+- [x] 09.12 Bobsleigh, luge y skeleton (deporte)
+- [x] 09.13 Nieve, hielo y material
 
 ## V. Combate, precisión y otros deportes
 
